@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../ico.png" type="image/png">
+    <link rel="stylesheet" href="home.css">
+    <title>Flight Centauri</title>
+    <script src="script.js"></script>
+</head>
+<body id="bg" >
+
+
+
+<button onclick="abrirMenu()">☰</button>
+
+<div id="menu" class="menu-lateral">
+  <button onclick="fecharMenu()">✖</button>
+  <button onclick="mostrar(1)" data-sec="1">entrada</button>
+  <button onclick="mostrar(2)" data-sec="2">entre em contato</button>
+  <button onclick="mostrar(3)" data-sec="3">Map</button>
+  <button onclick="mostrar(4)" data-sec="4">como funciona</button>
+  <button onclick="mostrar(5)" data-sec="5">sobre nos</button>
+</div>
+
+
+
+
+
+
+
+<section id="sec1" class="secao">
+  <div class="hero">
+    <div class="overlay"> </div>
+    <div class="content">
+    
+      <div class="logo-area">
+        <img src="../logo.png" alt="Flight Centauri Logo" />
+      </div>
+      <div class="text-area">
+        <h1>Explore novos horizontes com o Flight Centauri</h1>
+        <p> Site inspirados pelas estrelas.</p>
+        <button onclick="mostrar(3)">EXPLORE MAP</button>
+      </div>
+    </div>
+  </div> 
+</section>
+<section id="sec2" class="secao">  <div class="formulario">
+    <h2>Fale Conosco</h2>
+    <form>
+      Nome:
+      <input type="text" id="nome" name="nome" required>
+
+      E-mail:
+      <input type="email" id="email" name="email" required>
+
+      Assunto:
+      <input type="text" id="assunto" name="assunto" required>
+
+      Mensagem
+      <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<section id="sec3" class="secao">
+  
+<h1 class="h">Mapa interativos</h1>
+
+<div class="pAV"><span class="atencao">ATENÇÃO</span><br><span class="aviso"><U>o mapa de aeronaves</U> possui uma atualização diaria de 100 vezes a cada minuto</span></div>
+
+
+<table class="map">
+  <tr>
+    <td class="coluna">
+      <iframe src="http://localhost:8050" width="100%" height="100%" style="border:none;"></iframe>
+    </td>
+    <td class="coluna">
+      <iframe src="http://localhost:8501" width="100%" height="100%" style="border:none;"></iframe>
+    </td>
+  </tr>
+</table>
+
+</section>
+<section id="sec4" class="secao">
+<div class="conteiner">
+  <h1> Sistema de monitoramento de trafego aereo</h1>
+  <p>Este site foi desenvolvido  com o intuito de visualizar o espaço aereo, 
+    integrando os dados de voo e climaticos. Contem mapas interativos<br>
+     em tempo real de rastreamento aereo e monnitoramento climatico e livre para qual quer usuario.</p>
+  <h2> Ferramentas ultilizadas</h2>
+  <ul>
+    <li>
+      HTML/CSS criar e estilizar a pagina
+    </li>
+    <li>
+       Python para criar os mapas apartir dos dados das api
+    </li>
+    <li>
+      API de Dados de Voos da <a href="https://opensky-network.org/">OpenSky Network</a>.
+    </li>
+    <li>
+      API de dados meteorolpogicos da <a href="https://open-meteo.com/">Open-meteo</a>.
+    </li>
+  </ul>
+  <h2>Contrução dos mapas</h2>
+  <ol>
+    <li>
+      Biblioteca folium para dados meteorologicos, e plotly para dados de voo
+    </li>
+    <li>
+      Biblioteca request para chamar a api
+    </li>
+    <li>
+      Biblioteca panda para organizar dados da api
+    </li>
+    <li>
+      Dash e streamlit para construir o web com codigo python
+    </li>
+  </ol>
+  <h2>Execulsão dos programas</h2>
+  <ul>
+    <li>No arquivo meu.ipynb execulti todas as celulas</li>
+    <li>Execulte o arquivo meu_arquivo.py no terminar execulte <u>streamlit run meu_arquivo.py</u></li>
+  </ul>
+  <h2>Desenvolvedores</h2>
+  <b>ALUNOS:</b> Ariel Silva, Samuel Costa, Miguel Ângelo, Luiz Felipe <br>
+  <b>TURMA/SERIE:</b> 3° A
+</div>
+
+</section>
+<section id="sec5" class="secao">
+  <div class="conteiner">
+    <h2>Quem Somos – Flight Centauri</h2>
+<p>Na Flight Centauri, nosso compromisso é conectar você ao céu — com precisão, inovação e responsabilidade ambiental.</p>
+<h2>Missão</h2>
+<p>Oferecer dados de rastreamento aéreo e informações climáticas com alta precisão, acessibilidade e impacto positivo para viajantes, entusiastas da aviação, pesquisadores e profissionais da área.</p>
+ <h2>Visão</h2>
+<p>Ser referência global em inteligência atmosférica e mobilidade aérea, integrando tecnologia com propósito sustentável.</p>
+<h2>Valores</h2>
+<ul>
+<li>Transparência: Dados claros, confiáveis e acessíveis para todos.</li>
+<li>Inovação: Tecnologias em constante evolução para antecipar necessidades.</li>
+<li>Sustentabilidade: Monitoramento climático em prol do planeta.</li>
+<li>Confiabilidade: Serviços estáveis e informações precisas.</li>
+<li>Colaboração: Conexão entre humanos, máquinas e a atmosfera.</li>
+</ul>
+  </div>
+</section>
+<footer>
+  &copy; 2025 Flight Centauri. Todos os direitos reservados.
+</footer>
+</body>
+</html>

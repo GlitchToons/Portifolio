@@ -1,0 +1,13 @@
+
+.banner {
+    font-size: 50px;
+        width: 3000px;
+        height: 200px;
+        background-color: yellow;
+        border-radius: 10px;
+        padding: 10px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+  }
+  
+  
